@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Check, Github, Link as LinkIcon, Share2, ExternalLink, Calendar, MapPin, Building2 } from "lucide-react";
+import { Check, Link as LinkIcon, Share2, ExternalLink, Calendar, MapPin, Building2 } from "lucide-react";
 import { GitHubUser } from "@/lib/github";
 import GlassCard from "../ui/GlassCard";
 
@@ -58,6 +58,7 @@ export default function ProfileHeader({ user }: ProfileHeaderProps) {
           
           {/* Avatar Area with Pulsing Glowing Ring */}
           <div className="flex-shrink-0 mb-6 md:mb-0 relative">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={user.avatar_url}
               alt={user.name || user.login}

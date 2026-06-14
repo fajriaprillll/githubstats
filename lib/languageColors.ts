@@ -7,8 +7,8 @@ async function loadColors(): Promise<void> {
       "https://raw.githubusercontent.com/ozh/github-colors/master/colors.json"
     );
     if (!res.ok) return;
-    const data = await res.json();
-    Object.entries(data).forEach(([lang, val]: [string, any]) => {
+    const data = (await res.json()) as Record<string, { color?: string } | undefined>;
+    Object.entries(data).forEach(([lang, val]) => {
       if (val && val.color) {
         colorsMap.set(lang.toLowerCase(), val.color);
       }

@@ -24,6 +24,8 @@ export interface GitHubRepo {
   stargazers_count: number;
   forks_count: number;
   language: string | null;
+  pushed_at?: string;
+  updated_at?: string;
 }
 
 export interface LanguageStat {

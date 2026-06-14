@@ -56,6 +56,7 @@ export default function ProfileSection({ user }: ProfileSectionProps) {
       <GlassCard className="p-6">
         <div className="flex items-start space-x-4">
           {/* Avatar */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={user.avatar_url}
             alt={user.name || user.login}

@@ -48,8 +48,8 @@ export default function RepoCard({ repo }: RepoCardProps) {
     };
   }, [repo.language]);
 
-  // Read pushed_at or updated_at from the untyped API response
-  const rawDate = (repo as any).pushed_at || (repo as any).updated_at;
+  // Read pushed_at or updated_at from the GitHub API response
+  const rawDate = repo.pushed_at || repo.updated_at;
   const relativeTime = getRelativeTime(rawDate);
 
   return (
